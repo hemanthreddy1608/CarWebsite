@@ -1,0 +1,21 @@
+# Raw source archives (clip-3-jpg-frames.zip exceeds GitHub's 100 MB file limit)
+*.zip
+
+# Unoptimized source JPG frame folders (converted WebP sequences live in assets/frames/)
+clip-1-jpg-frames/
+clip-2-jpg-frames/
+clip-3-jpg-frames/
+flow-clip-jpg-frames/
+
+# Raw keyframe reference PNGs
+car image.png
+car-e1.png
+car-e2.png
+car-k1.png
+car-k2.png
+car-k3.png
+car-k4.png
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
